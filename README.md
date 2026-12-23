@@ -47,9 +47,9 @@
 
 | 域名 | DR | 注册 | 相关度 | 状态 |
 |---|---|---|---|---|
-| forums.macrumors.com | 86 | 开放自助（邮箱/验证码） | ★★★★ | 首批候选 |
-| forums.tomsguide.com | 86 | 开放自助（captcha） | ★★★★ | 首批候选 |
-| community.adobe.com | 96 | Adobe ID 开放（/community 路径） | ★★★ | 首批候选 |
+| forums.macrumors.com | 86 | 开放自助（/login/register，邮箱/验证码） | ★★★★ | 第一批首选 |
+| forums.tomsguide.com | 86 | 开放自助（邮箱+captcha） | ★★★★ | 第一批 |
+| community.adobe.com | 96 | Adobe ID 开放（/community 路径，邮箱验证） | ★★★ | 第二批 |
 | forums.pcgamer.com | 85 | 开放自助 | ★★★★ | 备选 |
 | wpforo.com/community | 89 | 开放注册（captcha） | ★★★ | 备选 |
 | community.mybb.com | 90 | 需真实 Chrome 过验证 | ★★ | 暂缓 |
